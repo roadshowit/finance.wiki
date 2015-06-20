@@ -11,9 +11,9 @@
 
     "data": {
 
-        "pageNo": 1,//当前页码
+        "pageNo": 1,//当前页码，TODO 改为fromTailId
 
-        "nextPageNo": 1,//下一页的页码（当nextPageNo==pageNo时，无下一页）
+        "nextPageNo": 1,//下一页的页码（当nextPageNo==pageNo时，无下一页）TODO 改为newTailId
 
         "transferList": [
 
